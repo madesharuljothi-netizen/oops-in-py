@@ -1,6 +1,2 @@
-class student:
-    grade = 10
-    print("Hi I am a student of grade", grade)
-
-ob = student()
-         
+class robot:
+    print("Hi I am a robot called alexa") 
